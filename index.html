@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praphul Kumar | Portfolio</title>
+    <style>
+        :root {
+            --black: #05060f;
+            --navy: #0b1238;
+            --blue: #2b4dff;
+            --violet: #8a5cf6;
+            --ice: #9fd8ff;
+            --text: #e6e9ff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Segoe UI", Roboto, Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text);
+            background:
+                radial-gradient(circle at 15% 10%, rgba(43, 77, 255, 0.35), transparent 40%),
+                radial-gradient(circle at 85% 60%, rgba(138, 92, 246, 0.30), transparent 45%),
+                linear-gradient(160deg, var(--black), var(--navy) 55%, var(--black));
+            background-attachment: fixed;
+            min-height: 100vh;
+            padding: 24px 16px;
+        }
+
+        /* Crystal (glass) cards */
+        header,
+        section,
+        footer {
+            max-width: 850px;
+            margin: 0 auto 24px;
+            padding: 28px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(159, 216, 255, 0.2);
+            border-radius: 18px;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+
+        section:hover {
+            border-color: var(--violet);
+            box-shadow: 0 8px 32px rgba(138, 92, 246, 0.35);
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        header p {
+            color: var(--ice);
+            font-size: 1.1rem;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 7vw, 3.2rem);
+            letter-spacing: 3px;
+            margin-bottom: 0;
+            background: linear-gradient(90deg, var(--ice), var(--violet), var(--blue));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        header img {
+            width: 200px;
+            max-width: 100%;
+            height: auto;
+            border-radius: 16px;
+            border: 2px solid var(--violet);
+            box-shadow: 0 0 25px rgba(138, 92, 246, 0.6);
+        }
+
+        h2 {
+            color: var(--ice);
+            font-size: 1.5rem;
+            margin-bottom: 16px;
+            padding-bottom: 6px;
+            border-bottom: 2px solid;
+            border-image: linear-gradient(90deg, var(--blue), var(--violet), transparent) 1;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            text-align: left;
+            vertical-align: top;
+            padding: 12px;
+            border-bottom: 1px solid rgba(159, 216, 255, 0.15);
+        }
+
+        th {
+            background: linear-gradient(90deg, rgba(43, 77, 255, 0.4), rgba(138, 92, 246, 0.4));
+        }
+
+        td:first-child {
+            color: var(--ice);
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        tbody tr:hover {
+            background: rgba(43, 77, 255, 0.15);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        li {
+            padding: 4px 0;
+        }
+
+        li::before {
+            content: "◆";
+            color: var(--violet);
+            margin-right: 10px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .tags li {
+            padding: 6px 16px;
+            border: 1px solid var(--violet);
+            border-radius: 30px;
+            background: rgba(43, 77, 255, 0.15);
+        }
+
+        .tags li::before {
+            content: none;
+        }
+
+        footer {
+            text-align: center;
+        }
+
+        a {
+            color: var(--ice);
+            text-decoration: none;
+        }
+
+        a:hover,
+        a:focus {
+            color: var(--violet);
+            text-shadow: 0 0 10px var(--violet);
+        }
+
+        .links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 24px;
+            margin-top: 12px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div>
+            <p>Hello viewer, I am</p>
+            <h1>PRAPHUL KUMAR</h1>
+        </div>
+        <img src="img231.jpeg" alt="Photo of Praphul Kumar">
+    </header>
+
+    <main>
+        <section>
+            <h2>About Me</h2>
+            <p>First-year B.Tech Computer Science and Engineering student with a passion for exploring technology and building practical projects. Eager to strengthen my programming and problem-solving skills and turn my ideas into real-world solutions. Seeking internships and collaborative projects where I can learn from experienced people, contribute meaningfully and grow as a software engineer.</p>
+        </section>
+
+        <section>
+            <h2>Academics</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Year</th>
+                        <th>Education</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2026 - Present</td>
+                        <td>B.Tech, Computer Science &amp; Engineering<br>Faculty of Technology, University of Delhi</td>
+                    </tr>
+                    <tr>
+                        <td>2025</td>
+                        <td>Class XII (Boards)<br>Himalayan International School, Patna</td>
+                    </tr>
+                    <tr>
+                        <td>2023</td>
+                        <td>Class X (Boards)<br>St. Karen's Secondary School, Patna</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Achievements</h2>
+            <ul>
+                <li>Scored 8 CGPA in Class XII Boards</li>
+                <li>Scored 9 CGPA in Class X Boards</li>
+                <li>Secured 94 percentile in JEE Main 2026</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <ul class="tags">
+                <li>C Programming</li>
+                <li>C++ and Object-Oriented Programming (OOP)</li>
+                <li>HTML</li>
+                <li>Python</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <p>Personal Portfolio Website</p>
+        </section>
+
+        <section>
+            <h2>Languages Known</h2>
+            <ul class="tags">
+                <li>English</li>
+                <li>Hindi</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <h2>Connect With Me</h2>
+        <p>Email: <a href="mailto:prafulkumar942@gmail.com">prafulkumar942@gmail.com</a></p>
+        <div class="links">
+            <a href="https://www.linkedin.com/in/praphul-kumar-48a335338" target="_blank">LinkedIn</a>
+            <a href="https://www.instagram.com/praphul1708/" target="_blank">Instagram</a>
+            <a href="https://github.com/Praphul4251M" target="_blank">GitHub</a>
+        </div>
+    </footer>
+</body>
+
+</html>
